@@ -185,6 +185,21 @@ const EspVsdDailyInspectionChecklist = lazy(() => import("@/pages/blog/category-
 const EspWellPerformanceDailyReview = lazy(() => import("@/pages/blog/category-4-integrated-solutions/esp-well-performance-daily-review"));
 const EspSparePartsStorageBasics = lazy(() => import("@/pages/blog/category-5-maintenance/esp-spare-parts-storage-basics"));
 const EspPreRunAssemblyChecklist = lazy(() => import("@/pages/blog/category-5-maintenance/esp-pre-run-assembly-checklist"));
+const EspPumpVibrationBaseline = lazy(() => import("@/pages/blog/category-1-pumps/esp-pump-vibration-baseline"));
+const EspPumpEfficiencyQuickCheck = lazy(() => import("@/pages/blog/category-1-pumps/esp-pump-efficiency-quick-check"));
+const EspPumpSandMonitoringRoutine = lazy(() => import("@/pages/blog/category-1-pumps/esp-pump-sand-monitoring-routine"));
+const EspMotorCurrentBalanceCheck = lazy(() => import("@/pages/blog/category-2-motors/esp-motor-current-balance-check"));
+const EspMotorStartStopCyclingControl = lazy(() => import("@/pages/blog/category-2-motors/esp-motor-start-stop-cycling-control"));
+const EspMotorInsulationResistanceBasics = lazy(() => import("@/pages/blog/category-2-motors/esp-motor-insulation-resistance-basics"));
+const EspGasSeparatorPerformanceCheck = lazy(() => import("@/pages/blog/category-3-gas-separation/esp-gas-separator-performance-check"));
+const EspHighGorStartupPlan = lazy(() => import("@/pages/blog/category-3-gas-separation/esp-high-gor-startup-plan"));
+const EspGasAnchorInspectionGuide = lazy(() => import("@/pages/blog/category-3-gas-separation/esp-gas-anchor-inspection-guide"));
+const EspControlRoomShiftHandover = lazy(() => import("@/pages/blog/category-4-integrated-solutions/esp-control-room-shift-handover"));
+const EspPowerQualityMonitoringBasics = lazy(() => import("@/pages/blog/category-4-integrated-solutions/esp-power-quality-monitoring-basics"));
+const EspAlarmPriorityBasics = lazy(() => import("@/pages/blog/category-4-integrated-solutions/esp-alarm-priority-basics"));
+const EspPullInspectionPhotoRecords = lazy(() => import("@/pages/blog/category-5-maintenance/esp-pull-inspection-photo-records"));
+const EspWorkoverSparesChecklist = lazy(() => import("@/pages/blog/category-5-maintenance/esp-workover-spares-checklist"));
+const EspMaintenanceKpiBasics = lazy(() => import("@/pages/blog/category-5-maintenance/esp-maintenance-kpi-basics"));
 
 function Router() {
   return (
@@ -361,6 +376,21 @@ function Router() {
         <Route path="/blog/esp-well-performance-daily-review" component={EspWellPerformanceDailyReview} />
         <Route path="/blog/esp-spare-parts-storage-basics" component={EspSparePartsStorageBasics} />
         <Route path="/blog/esp-pre-run-assembly-checklist" component={EspPreRunAssemblyChecklist} />
+        <Route path="/blog/esp-pump-vibration-baseline" component={EspPumpVibrationBaseline} />
+        <Route path="/blog/esp-pump-efficiency-quick-check" component={EspPumpEfficiencyQuickCheck} />
+        <Route path="/blog/esp-pump-sand-monitoring-routine" component={EspPumpSandMonitoringRoutine} />
+        <Route path="/blog/esp-motor-current-balance-check" component={EspMotorCurrentBalanceCheck} />
+        <Route path="/blog/esp-motor-start-stop-cycling-control" component={EspMotorStartStopCyclingControl} />
+        <Route path="/blog/esp-motor-insulation-resistance-basics" component={EspMotorInsulationResistanceBasics} />
+        <Route path="/blog/esp-gas-separator-performance-check" component={EspGasSeparatorPerformanceCheck} />
+        <Route path="/blog/esp-high-gor-startup-plan" component={EspHighGorStartupPlan} />
+        <Route path="/blog/esp-gas-anchor-inspection-guide" component={EspGasAnchorInspectionGuide} />
+        <Route path="/blog/esp-control-room-shift-handover" component={EspControlRoomShiftHandover} />
+        <Route path="/blog/esp-power-quality-monitoring-basics" component={EspPowerQualityMonitoringBasics} />
+        <Route path="/blog/esp-alarm-priority-basics" component={EspAlarmPriorityBasics} />
+        <Route path="/blog/esp-pull-inspection-photo-records" component={EspPullInspectionPhotoRecords} />
+        <Route path="/blog/esp-workover-spares-checklist" component={EspWorkoverSparesChecklist} />
+        <Route path="/blog/esp-maintenance-kpi-basics" component={EspMaintenanceKpiBasics} />
         <Route path="/contact" component={Contact} />
         <Route component={NotFound} />
       </Switch>
